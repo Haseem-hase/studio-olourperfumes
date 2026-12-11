@@ -1,5 +1,6 @@
 import { bestSellerType } from "./bestSeller";
 import { categoryType } from "./category";
+import { categoryBentoCard } from "./categoryBentoCard";
 import { heroSection } from "./heroSection";
 import { perfumeImageType } from "./objects/perfumeImage";
 import { perfumeTabType } from "./objects/perfumeTab";
@@ -17,6 +18,7 @@ export const schemaTypes = [
     bestSellerType,
     signatureFavoriteType,
     heroSection,
+    categoryBentoCard,
 
     //reusable objects
     perfumeVariantType,
