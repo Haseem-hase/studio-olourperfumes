@@ -87,6 +87,24 @@ export const perfumeCollectionType = defineType({
     }),
 
     defineField({
+      name: 'gender',
+      title: 'Gender',
+      type: 'string',
+      group: 'basic',
+      description: 'Select the intended audience for this perfume.',
+      options: {
+        list: [
+          { title: 'For Him', value: 'him' },
+          { title: 'For Her', value: 'her' },
+          { title: 'Unisex', value: 'unisex' },
+        ],
+        layout: 'radio',
+        direction: 'horizontal',
+      },
+      validation: (Rule) => Rule.required(),
+    }),
+
+    defineField({
       name: 'shortDescription',
       title: 'Short Description',
       type: 'text',
@@ -337,9 +355,8 @@ export const perfumeCollectionType = defineType({
       return {
         title,
         media,
-        subtitle: `${category || 'No Category'} | ${
-          price ?? 'No Price'
-        } | ${isActive ? 'Active' : 'Inactive'}`,
+        subtitle: `${category || 'No Category'} | ${price ?? 'No Price'
+          } | ${isActive ? 'Active' : 'Inactive'}`,
       }
     },
   },
